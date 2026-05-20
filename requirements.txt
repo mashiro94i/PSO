@@ -1,0 +1,4 @@
+# PSO 專案相依套件（pip install -r requirements.txt）
+numpy>=1.23
+matplotlib>=3.7
+pillow>=9.0

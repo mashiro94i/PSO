@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# 執行後可重新產生
+output/
