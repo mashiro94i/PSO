@@ -8,5 +8,7 @@ venv/
 .DS_Store
 Thumbs.db
 
-# 執行後可重新產生
-output/
+# 課程 docx 不上傳（僅本地保留）
+00_02_最佳化演算法_考試02(PSO).docx
+最佳化演算法 （基因演算法 ✕ AI 工具應用）.docx
+*.docx

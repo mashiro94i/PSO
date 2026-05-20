@@ -1,0 +1,28 @@
+Rosenbrock gBest 軌跡指標（參數與 convergence_all_key / 穩定性相同）
+T=350, seed=42, vmax=0.5*range, clipping
+tortuosity = 路徑長/直線距離；mean_valley_offset = 平均 |y - x^2|
+
+[w-大] w=0.95 | [w-大] w=0.95 N=40, w=0.95, c1=2.0, c2=2.0
+  tortuosity=1.361, mean|y-x^2|=0.0027, max|y-x^2|=0.0493
+
+[w-小] w=0.40 | [w-小] w=0.40 N=40, w=0.4, c1=2.0, c2=2.0
+  tortuosity=1.297, mean|y-x^2|=0.0007, max|y-x^2|=0.1000
+
+[w-t/T] w=0.9→0.4 | [w-t/T] w=0.9→0.4 N=40, w=0.9->0.4(t/T), c1=2.0, c2=2.0
+  tortuosity=1.488, mean|y-x^2|=0.0026, max|y-x^2|=0.0493
+
+[c1c2-探索] c1=2.5 c2=0.5 | [c1c2-探索] c1=2.5 c2=0.5 N=40, w=0.7, c1=2.5, c2=0.5
+  tortuosity=2.849, mean|y-x^2|=0.0015, max|y-x^2|=0.0903
+
+[c1c2-利用] c1=0.5 c2=2.5 | [c1c2-利用] c1=0.5 c2=2.5 N=40, w=0.7, c1=0.5, c2=2.5
+  tortuosity=1.421, mean|y-x^2|=0.0013, max|y-x^2|=0.0493
+
+[N-少] N=15 | [N-少] N=15 N=15, w=0.7, c1=2.0, c2=2.0
+  tortuosity=1.354, mean|y-x^2|=0.0031, max|y-x^2|=0.1545
+
+[N-多] N=80 | [N-多] N=80 N=80, w=0.7, c1=2.0, c2=2.0
+  tortuosity=9.745, mean|y-x^2|=0.0007, max|y-x^2|=0.0564
+
+【如何看圖】
+1. trajectory_gbest_steps_*.png：箭頭左右交替 → 可能穿越狹谷；沿 y=x^2 → 沿谷前進。
+2. 對照 [w-大] vs [w-小]、[c1c2-探索] vs [利用]、[N-少] vs [N-多]。
